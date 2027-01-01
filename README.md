@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | [1](DSA/day-01/README.md) | Addition and running totals | 1–3 |
 | 2 | Comparisons and conditions | 4–6 |
-| 3 | Counters and loops | 7–9 |
+| [3](DSA/day-03/README.md) | Counters and loops | 7–9 |
 | 4 | Digits and place value | 10–12 |
 | 5 | Factors and divisibility | 13–15 |
 | 6 | List traversal | 16–18 |
